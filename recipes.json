@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Web Traffic",
+    "bpf": "tcp port 80 or tcp port 443 or tcp port 8080"
+  },
+  {
+    "name": "SSH Traffic",
+    "bpf": "tcp port 22"
+  },
+  {
+    "name": "Local Network",
+    "bpf": "net 192.168.0.0/16 or net 10.0.0.0/8 or net 172.16.0.0/12"
+  },
+  {
+    "name": "Email Traffic",
+    "bpf": "tcp port 25 or tcp port 587 or tcp port 993 or tcp port 995"
+  }
+]
